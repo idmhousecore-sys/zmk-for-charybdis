@@ -51,7 +51,7 @@ layers:
   - '&strelka'
   - Cmd
   - Alt
-  - Cmd
+  - Shift
   - {t: BSPC, h: Shift}
   - Space
   - Raise
@@ -363,7 +363,7 @@ combos:
   k: '?'
 - p: [14, 15]
   k: +
-- p: [41, 42]
+- p: [26, 27]
   k: '='
 - p: [39, 38]
   k: '~'
