@@ -17,37 +17,37 @@
         rbl {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <27 28>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         rbr {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <31 32>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         qbl {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <39 40>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         qbr {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <43 44>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         fbl {
             bindings = <&kp LEFT_BRACE>;
             key-positions = <16 15>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         fbr {
             bindings = <&kp RIGHT_BRACE>;
             key-positions = <19 20>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         minus {
@@ -59,7 +59,7 @@
         backslash {
             bindings = <&kp BACKSLASH>;
             key-positions = <32 33>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         question {
@@ -71,19 +71,19 @@
         plus {
             bindings = <&kp PLUS>;
             key-positions = <14 15>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         equal {
             bindings = <&kp EQUAL>;
             key-positions = <26 27>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         tilda {
             bindings = <&kp TILDE>;
             key-positions = <39 38>;
-            timeout-ms = <35>;
+            timeout-ms = <15>;
         };
 
         tochkazapyataya {
