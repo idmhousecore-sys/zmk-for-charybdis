@@ -51,7 +51,7 @@ layers:
   - '&strelka'
   - Cmd
   - Alt
-  - Shift
+  - Cmd
   - {t: BSPC, h: Shift}
   - Space
   - Raise
@@ -165,7 +165,7 @@ layers:
   - ''
   - Cmd
   - Alt
-  - Cmd
+  - {t: ▽, type: trans}
   - {t: BSPC, h: Shift}
   - Space
   - {type: held}
@@ -222,7 +222,7 @@ layers:
   - '&bootloader'
   - Cmd
   - Scroll
-  - Cmd
+  - {t: ▽, type: trans}
   - {t: BSPC, h: Shift}
   - Space
   - Raise
@@ -279,7 +279,7 @@ layers:
   - '&bootloader'
   - Cmd
   - {t: Enter, h: Alt}
-  - Cmd
+  - {t: ▽, type: trans}
   - {t: BSPC, h: Shift}
   - Space
   - Raise
