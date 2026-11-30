@@ -162,7 +162,7 @@
 &kp LC(LEFT_SHIFT)  &kp Q   &kp W   &kp E         &kp R         &kp T               &kp Y                      &kp U      &kp I      &kp O    &kp P          &none
 &kp LG(LA(LEFT))    &kp A   &kp S   &kp D         &kp F         &kp G               &kp H                      &kp J      &kp K      &kp L    &kp SEMICOLON  &kp LG(LA(RIGHT))
 &none               &kp Z   &kp X   &kp C         &kp V         &kp B               &kp N                      &kp M      &kp COMMA  &kp DOT  &lt 3 SLASH    &strelka
-                                    &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_GUI        &mt RIGHT_SHIFT BACKSPACE  &kp SPACE
+                                    &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT      &mt RIGHT_SHIFT BACKSPACE  &kp SPACE
                                                   &mo 2         &kp LEFT_CONTROL    &kp TAB
             >;
         };
