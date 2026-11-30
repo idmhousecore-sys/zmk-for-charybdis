@@ -51,7 +51,7 @@ layers:
   - '&strelka'
   - Cmd
   - Alt
-  - Cmd
+  - Shift
   - {t: BSPC, h: Shift}
   - Space
   - Raise
