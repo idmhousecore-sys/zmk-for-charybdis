@@ -17,49 +17,48 @@
         rbl {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <27 28>;
-            timeout-ms = <15>;
+            timeout-ms = <25>;
         };
 
         rbr {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <31 32>;
-            timeout-ms = <15>;
+            timeout-ms = <25>;
         };
 
         qbl {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <39 40>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         qbr {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <43 44>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         fbl {
             bindings = <&kp LEFT_BRACE>;
             key-positions = <16 15>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         fbr {
             bindings = <&kp RIGHT_BRACE>;
             key-positions = <19 20>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         minus {
             bindings = <&kp MINUS>;
             key-positions = <43 40>;
-            timeout-ms = <35>;
         };
 
         backslash {
             bindings = <&kp BACKSLASH>;
             key-positions = <32 33>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         question {
@@ -71,19 +70,19 @@
         plus {
             bindings = <&kp PLUS>;
             key-positions = <14 15>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         equal {
             bindings = <&kp EQUAL>;
             key-positions = <26 27>;
-            timeout-ms = <15>;
+            timeout-ms = <22>;
         };
 
         tilda {
             bindings = <&kp TILDE>;
             key-positions = <39 38>;
-            timeout-ms = <15>;
+            timeout-ms = <35>;
         };
 
         tochkazapyataya {
@@ -101,7 +100,6 @@
         apostrophe {
             bindings = <&kp P>;
             key-positions = <44 39>;
-            timeout-ms = <35>;
         };
 
         kavychki {
