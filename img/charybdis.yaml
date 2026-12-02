@@ -385,3 +385,5 @@ combos:
   k: '&fduwev'
 - p: [36, 47]
   k: '5'
+- p: [50, 51]
+  k: Sft+Enter

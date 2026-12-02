@@ -460,6 +460,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 392)" class="layer-Lower">
@@ -785,6 +793,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 784)" class="layer-Raise">
@@ -1101,6 +1117,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1176)" class="layer-Mouse">
@@ -1404,6 +1428,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1568)" class="layer-Scroll">
@@ -1693,6 +1725,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1960)" class="layer-5">
@@ -2025,6 +2065,14 @@ path.combo {
 <a href="#x_x">
 <text x="364" y="196" class="combo tap layer-activator">5</text>
 </a></g>
+<g class="combo combopos-21">
+<path d="M364,252 l-37,0" class="combo"/>
+<path d="M364,252 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="350" y="239" width="28" height="26" class="combo"/>
+<text x="364" y="252" class="combo tap">
+<tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
+</text>
+</g>
 </g>
 </g>
 </svg>
