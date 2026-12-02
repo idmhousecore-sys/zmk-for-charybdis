@@ -133,6 +133,11 @@
             bindings = <&mo 5>;
             key-positions = <36 47>;
         };
+
+        shift_enter {
+            bindings = <&kp LS(ENTER)>;
+            key-positions = <50 51>;
+        };
     };
 
     macros {
