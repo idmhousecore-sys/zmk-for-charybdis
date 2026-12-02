@@ -75,8 +75,8 @@
 
         equal {
             bindings = <&kp EQUAL>;
-            key-positions = <26 27>;
-            timeout-ms = <22>;
+            key-positions = <16 19>;
+            timeout-ms = <35>;
         };
 
         tilda {
@@ -120,7 +120,7 @@
 
         nizhnee_podcherkivanie {
             bindings = <&kp LS(MINUS)>;
-            key-positions = <41 40>;
+            key-positions = <20 15>;
             timeout-ms = <35>;
         };
 
