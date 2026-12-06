@@ -64,7 +64,7 @@
         question {
             bindings = <&kp QUESTION>;
             key-positions = <45 38>;
-            timeout-ms = <61>;
+            timeout-ms = <70>;
         };
 
         plus {
@@ -76,7 +76,7 @@
         equal {
             bindings = <&kp EQUAL>;
             key-positions = <16 19>;
-            timeout-ms = <35>;
+            timeout-ms = <40>;
         };
 
         tilda {
@@ -120,7 +120,7 @@
 
         nizhnee_podcherkivanie {
             bindings = <&kp LS(MINUS)>;
-            key-positions = <20 15>;
+            key-positions = <40 41>;
             timeout-ms = <35>;
         };
 
