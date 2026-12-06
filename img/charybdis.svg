@@ -446,10 +446,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
@@ -783,10 +781,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
@@ -1111,10 +1107,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
@@ -1426,10 +1420,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
@@ -1727,10 +1719,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
@@ -2071,10 +2061,8 @@ path.combo {
 <text x="364" y="252" class="combo tap">Enter</text>
 </g>
 <g class="combo combopos-18">
-<path d="M364,84 l149,0" class="combo"/>
-<path d="M364,84 l-149,0" class="combo"/>
-<rect rx="6" ry="6" x="350" y="71" width="28" height="26" class="combo"/>
-<text x="364" y="84" class="combo tap">Sft+-</text>
+<rect rx="6" ry="6" x="266" y="183" width="28" height="26" class="combo"/>
+<text x="280" y="196" class="combo tap">Sft+-</text>
 </g>
 <g class="combo combopos-19">
 <path d="M364,28 l-317,0" class="combo"/>
