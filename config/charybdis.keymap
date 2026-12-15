@@ -98,7 +98,7 @@
         };
 
         apostrophe {
-            bindings = <&kp P>;
+            bindings = <&kp LA(P)>;
             key-positions = <44 39>;
         };
 
