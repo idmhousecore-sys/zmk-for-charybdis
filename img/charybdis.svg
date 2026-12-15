@@ -425,7 +425,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
@@ -760,7 +760,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
@@ -1086,7 +1086,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
@@ -1399,7 +1399,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
@@ -1698,7 +1698,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
@@ -2040,7 +2040,7 @@ path.combo {
 <path d="M364,196 l149,0" class="combo"/>
 <path d="M364,196 l-149,0" class="combo"/>
 <rect rx="6" ry="6" x="350" y="183" width="28" height="26" class="combo"/>
-<text x="364" y="196" class="combo tap">P</text>
+<text x="364" y="196" class="combo tap">Alt+P</text>
 </g>
 <g class="combo combopos-15">
 <rect rx="6" ry="6" x="546" y="183" width="28" height="26" class="combo"/>
