@@ -472,6 +472,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 392)" class="layer-Raise">
@@ -798,6 +803,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 784)" class="layer-Lower">
@@ -1137,6 +1147,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1176)" class="layer-Mouse">
@@ -1450,6 +1465,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1568)" class="layer-Scroll">
@@ -1749,6 +1769,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 <g transform="translate(30, 1960)" class="layer-5">
@@ -2091,6 +2116,11 @@ path.combo {
 <tspan x="364" dy="-0.6em">Sft+</tspan><tspan x="364" dy="1.2em">Enter</tspan>
 </text>
 </g>
+<g class="combo combopos-22">
+<rect rx="6" ry="6" x="238" y="267" width="28" height="26" class="combo"/>
+<a href="#Lower">
+<text x="252" y="280" class="combo tap layer-activator">Lower</text>
+</a></g>
 </g>
 </g>
 </svg>

@@ -387,3 +387,5 @@ combos:
   k: '5'
 - p: [50, 51]
   k: Sft+Enter
+- p: [53, 49]
+  k: Lower
