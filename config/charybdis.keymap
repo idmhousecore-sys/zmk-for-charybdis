@@ -138,6 +138,11 @@
             bindings = <&kp LS(ENTER)>;
             key-positions = <50 51>;
         };
+
+        numpad {
+            bindings = <&mo 2>;
+            key-positions = <53 49>;
+        };
     };
 
     macros {
